@@ -50,39 +50,13 @@ footer a{color:#fbf6ef;font-weight:500;text-decoration:none;padding:6px 0;displa
 
 </main>
 <footer><div class="in"><span>Hannah’s Nest · For this child I prayed · CAC No. 10002512</span><span><a href="/">Home</a> · <a href="/privacy">Privacy</a> · <a href="/membership-terms">Membership terms</a> · <a href="mailto:info@hannahsnest.org">info@hannahsnest.org</a></span></div></footer>
-<!-- Hannah's Nest soft cursor (desktop/laptop only) -->
+<!-- Hannah's Nest petal cursor -->
 <style>
 @media (hover:hover) and (pointer:fine){
- html.hn-cur, html.hn-cur *{cursor:none!important}
- html.hn-cur input, html.hn-cur textarea, html.hn-cur [contenteditable]{cursor:text!important}
- .hn-cd,.hn-cr{position:fixed;left:0;top:0;pointer-events:none;z-index:2147483647;border-radius:50%;transform:translate(-50%,-50%)}
- .hn-cd{width:8px;height:8px;background:#b5654a;box-shadow:0 0 0 1.5px #fbf6ef}
- .hn-cr{width:34px;height:34px;border:1.5px solid rgba(181,101,74,.75);background:rgba(246,220,180,.10);box-shadow:0 0 0 1px rgba(251,246,239,.35);transition:width .25s ease,height .25s ease,background .25s ease,border-color .25s ease,opacity .2s}
- .hn-cr.on{width:56px;height:56px;background:rgba(212,154,124,.22);border-color:rgba(212,154,124,.9)}
- .hn-cr.down{width:26px;height:26px}
- .hn-cd.hide,.hn-cr.hide{opacity:0}
+ html,body{cursor:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2230%22 height=%2230%22 viewBox=%220 0 30 30%22%3E%3Cpath d=%22M2 2 C12 2.5 24 9 26.5 20 C27.5 25 24 28 19.5 27 C9.5 24.5 2.5 13 2 2 Z%22 fill=%22%23d49a7c%22 stroke=%22%23fbf6ef%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M2.8 2.8 C9 9 15 15 22.5 24%22 stroke=%22%238f4a33%22 stroke-width=%221.3%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3C/svg%3E") 2 2,auto}
+ a,button,[role=button],summary,label,select,.ih-btn,[onclick],[tabindex]:not([tabindex="-1"]),[style*="cursor: pointer"],[style*="cursor:pointer"]{cursor:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2230%22 height=%2230%22 viewBox=%220 0 30 30%22%3E%3Cpath d=%22M2 2 C12 2.5 24 9 26.5 20 C27.5 25 24 28 19.5 27 C9.5 24.5 2.5 13 2 2 Z%22 fill=%22%23b5654a%22 stroke=%22%23fbf6ef%22 stroke-width=%221.7%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M2.8 2.8 C9 9 15 15 22.5 24%22 stroke=%22%23fbf6ef%22 stroke-width=%221.3%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3C/svg%3E") 2 2,pointer!important}
+ input:not([type=button]):not([type=submit]):not([type=checkbox]):not([type=radio]),textarea,[contenteditable]{cursor:text!important}
 }
 </style>
-<script>
-(function(){
- if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
- var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
- function go(){
-  var d=document.createElement('div'),r=document.createElement('div');
-  d.className='hn-cd hide';r.className='hn-cr hide';d.setAttribute('aria-hidden','true');r.setAttribute('aria-hidden','true');
-  document.body.appendChild(r);document.body.appendChild(d);document.documentElement.classList.add('hn-cur');
-  var x=-100,y=-100,rx=-100,ry=-100;
-  addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY;d.classList.remove('hide');r.classList.remove('hide');
-   var t=e.target.closest&&e.target.closest('a,button,[role=button],summary,label,select,.ih-btn');r.classList.toggle('on',!!t);
-   var tx=e.target.closest&&e.target.closest('input,textarea,[contenteditable]');d.style.opacity=r.style.opacity=tx?0:'';},{passive:true});
-  document.addEventListener('mouseleave',function(){d.classList.add('hide');r.classList.add('hide')});
-  addEventListener('mousedown',function(){r.classList.add('down')});addEventListener('mouseup',function(){r.classList.remove('down')});
-  (function loop(){rx+=(x-rx)*(rm?1:.2);ry+=(y-ry)*(rm?1:.2);
-   d.style.transform='translate('+(x-4)+'px,'+(y-4)+'px)';
-   var w=r.offsetWidth;r.style.transform='translate('+(rx-w/2)+'px,'+(ry-w/2)+'px)';requestAnimationFrame(loop)})();
- }
- if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
-})();
-</script>
 
 </body></html>

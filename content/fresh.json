@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11",
+  "updated": "2026-12",
   "note": "Fresh content for hannahsnest.org. Items here are ADDED to what is built into each page. jar: [id, category (joy|peace|grow|together|faith), time label, title, how, why]. promises: {ref, q}. cards: {ref, q, say, do, pray}. home and nest: short scroller phrases.",
   "jar": [
     ["picnic", "together", "AN AFTERNOON", "Have a small picnic for two", "Pack puff-puff, fruit and a cold drink, and find a quiet spot outside, even your own balcony. Phones away for one hour.", "Why it helps: simple, unhurried time together reminds you that you are a family already."],
@@ -7,10 +7,23 @@
     ["gratitude3", "faith", "5 MINUTES A DAY", "Three thank-yous before bed", "Each night this week, write or say three things you are thankful for today, however small.", "Why it helps: gratitude gently trains your eyes to notice the good God is still doing."],
     ["declutter", "peace", "30 MINUTES", "Clear one small corner", "Choose one drawer, shelf or bag and clear it out. Give away what you don’t need.", "Why it helps: a little order on the outside often brings a little calm on the inside."],
     ["learnsong", "grow", "15 MINUTES A DAY", "Learn a new hymn or song", "Pick a hymn or song you’ve always liked and learn all the words this week. Sing it in the shower.", "Why it helps: learning something new gives your mind a gentle place to rest."],
-    ["checkin", "together", "10 MINUTES", "Check on a friend who checks on you", "Send a voice note to the friend who always asks how you are. This time, ask about her.", "Why it helps: giving care, not only receiving it, fills your heart too."]
+    ["checkin", "together", "10 MINUTES", "Check on a friend who checks on you", "Send a voice note to the friend who always asks how you are. This time, ask about her.", "Why it helps: giving care, not only receiving it, fills your heart too."],
+    ["answers", "peace", "15 MINUTES", "Plan your December answers", "Write one short, kind reply to the question you dread at family gatherings, like 'We're trusting God with that. How is your business going?' Agree on it with your husband before the parties start.", "Why it helps: when you already have your words, a hard question loses some of its power over you."],
+    ["harmattan", "peace", "15 MINUTES", "A harmattan care ritual", "Before bed, rub shea butter on your hands, feet and lips, drink a glass of warm water and put on soft socks. Do it slowly, like it matters, because it does.", "Why it helps: caring for your body gently in the dry season reminds you that it deserves kindness, not blame."],
+    ["carols", "faith", "AN EVENING", "Go to a carol service", "Find a carol night or Nine Lessons service at a church near you, or play carols at home and sing along. Go with someone who feels safe, and leave whenever you need to.", "Why it helps: singing old songs of hope with others lets your heart rest in something bigger than this season."],
+    ["outing", "together", "HALF A DAY", "Choose one December outing", "Pick one free or low-cost thing this month: a beach day, a church concert, a carnival or lunch at a friend's house. Go for the fun, and come home when you're tired.", "Why it helps: you don't have to do all of December, but you deserve some of its joy."],
+    ["aftermeal", "grow", "10 MINUTES", "Walk for ten after meals", "After lunch or dinner, take a slow 10-minute walk round your compound or street. No tracker, no target, just fresh air.", "Why it helps: small, easy movement adds up and gives your mind a little room to breathe."],
+    ["thanklist", "faith", "30 MINUTES", "Write your 2026 thank-you list", "List the ways God carried you this year: the friends who stayed, the things you learned, the hard days you got through. Keep it in your Bible for next December.", "Why it helps: looking back on how you were held makes it easier to trust the year ahead."]
   ],
-  "promises": [],
-  "cards": [],
-  "home": [],
-  "nest": []
+  "promises": [
+    {"ref": "Psalm 3:3", "q": "But You, O LORD, are a shield around me, my glory, and the One who lifts my head."},
+    {"ref": "Psalm 145:18", "q": "The LORD is near to all who call on Him, to all who call out to Him in truth."},
+    {"ref": "Psalm 63:7", "q": "For You are my help; I will sing for joy in the shadow of Your wings."}
+  ],
+  "cards": [
+    {"ref": "Psalm 32:8", "q": "I will instruct you and teach you the way you should go; I will give you counsel and watch over you.", "say": "You don't need to have the next step figured out. God promises to guide you and keep watch over you, one step at a time.", "do": "Write down one decision you're carrying and leave it with God in prayer tonight.", "pray": "Lord, teach me the way to go today, and keep Your eye on me."},
+    {"ref": "2 Thessalonians 3:16", "q": "Now may the Lord of peace Himself give you peace at all times and in every way. The Lord be with all of you.", "say": "'At all times' includes the family gatherings, the scrolling and the quiet nights. His peace can walk with you into every room this December.", "do": "Before you walk into any gathering this month, pause at the door and breathe slowly three times.", "pray": "Lord of peace, give me Your peace in every room I enter today."}
+  ],
+  "home": ["Ẹ kú ọdún, Sister", "You belong here", "God dey with you", "Your heart is safe here"],
+  "nest": ["You can leave the party early", "It's okay if December feels heavy", "You don't owe anyone an explanation", "Your hope can be quiet"]
 }
