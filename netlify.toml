@@ -2,11 +2,6 @@
   publish = "."
 
 [[redirects]]
-  from = "/waitlist"
-  to = "https://tally.so/r/X5J4d4"
-  status = 302
-
-[[redirects]]
   from = "/terms"
   to = "/membership-terms"
   status = 301
