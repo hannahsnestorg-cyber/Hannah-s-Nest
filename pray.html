@@ -639,10 +639,6 @@ return await new Promise((r) => c.toBlob(r, 'image/png'));
 }
 async offerFile(blob, name) {
 if (!blob) return;
-try {
-const dl = window.claude && window.claude.use ? await window.claude.use('downloads') : null;
-if (dl) { await dl.save({ filename: name, data: blob }); this.setState({ saveMsg: 'Saved. Keep it somewhere you will see it.' }); return; }
-} catch (err) { if (err && err.code === 'declined') { return; } }
 try { const u = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000); this.setState({ saveMsg: 'Saved to your downloads.' }); } catch (e) { this.setState({ saveMsg: 'Press and hold the card above to save it to your phone.' }); }
 }
 async finishCheckin(word) {
